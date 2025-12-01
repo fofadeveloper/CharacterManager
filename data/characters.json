@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Hero",
+    "level": 5,
+    "health": 10
+  },
+  {
+    "name": "Mage",
+    "level": 3,
+    "health": 20
+  }
+]
